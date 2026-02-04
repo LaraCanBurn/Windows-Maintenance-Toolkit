@@ -1,0 +1,35 @@
+{
+  "safeMode": true,
+  "dryRunByDefault": false,
+  "cleanup": {
+    "enableUserTemp": true,
+    "enableSystemTemp": false,
+    "minAgeDays": 3,
+    "extraPaths": [],
+    "showExamples": false,
+    "maxItemsToShow": 25,
+    "maxDirsToShow": 25,
+    "allowLiveInSafeMode": false
+  },
+  "disk": {
+    "freeSpaceAlertGB": 10
+  },
+  "network": {
+    "pingTargets": ["8.8.8.8", "1.1.1.1"],
+    "localScan": {
+      "enabled": false,
+      "cidr": "192.168.1.0/24"
+    }
+  },
+  "files": {
+    "largeFilesTopN": 20,
+    "organizeEnabled": false
+  },
+  "ui": {
+    "verbose": false,
+    "noAnsi": false
+  },
+  "logging": {
+    "level": "info"
+  }
+}
